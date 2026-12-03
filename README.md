@@ -6,6 +6,10 @@
 
 [process](#process)
 
+[Project Insights](#project-insights)
+
+[Dashboard](#dashboard)
+
 [Final Conclusion](#final-conclusion)
 
 
