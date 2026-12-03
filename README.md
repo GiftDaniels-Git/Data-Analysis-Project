@@ -1,4 +1,11 @@
 # HEALTH PERFORMANCE DASHBOARD - Power BI Project
+
+## Table of contents
+
+[Project Objectives](#project-objective)
+
+[process](#process)
+
 ## Project Objective
 The objective of this project is to analyze healthcare data and develop an interactive Health Performance Dashboard using Power BI. The dashboard provides insights into treatment costs, health conditions, gender distribution, patient outcomes, age groups, and treatment methods.
 The goal is to help healthcare stakeholders understand health trends, monitor treatment performance, identify common health conditions, and make informed decisions that can improve healthcare delivery.
@@ -75,6 +82,7 @@ The dashboard revealed the following insights:
     -	The visualization helps compare the distribution of different health conditions across age groups.
 ## Dashboard
 <img width="967" height="1071" alt="health_performance_dashboard_collage" src="https://github.com/user-attachments/assets/dc07efec-d67a-48ea-8f19-c23acdbfdef4" />
+    Dataset Used    <a href="https://github.com/GiftDaniels-Git/Data-Analysis-Project/blob/main/README.md">Power BI Data</a>
 
 ## Final Conclusion
 The Health Performance Dashboard provides a clear overview of healthcare performance by analyzing treatment costs, health conditions, patient demographics, treatment methods, and treatment outcomes.
