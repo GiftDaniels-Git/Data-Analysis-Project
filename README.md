@@ -4,7 +4,7 @@
 
 [Project Objectives](#project-objective)
 
-[process](#process)
+[Process](#process)
 
 [Project Insights](#project-insights)
 
